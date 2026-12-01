@@ -51,7 +51,7 @@ jobs:
       # Installs scadman and syncs the libraries scadman.lock pins into .scadman/env,
       # which the justfile puts on OPENSCADPATH.
       - name: Install the OpenSCAD libraries
-        uses: CameronBrooks11/scadman/setup@v0.1.0-alpha.8
+        uses: CameronBrooks11/scadman/setup@v0.1.0-alpha.11
         with:
           sync: "true"
 
